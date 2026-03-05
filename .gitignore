@@ -1,0 +1,12 @@
+# Colcon (ROS 2)
+build/
+install/
+log/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
